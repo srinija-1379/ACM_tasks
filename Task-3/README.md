@@ -22,14 +22,6 @@ A role-based student portal for managing announcements, study resources (with fi
 - File upload support (`.pdf`, `.doc`, `.docx`, `.ppt`, `.pptx`, max 10 MB)
 - Search, category/date filtering, and Admin statistics dashboard
 
-## Local Setup
-
-### 1. Database
-Create a PostgreSQL database and run `backend/schema.sql`.
-
-### 2. Backend
-```bash
-cd backend
-cp .env.example .env   # Fill in DB credentials and JWT_SECRET
-npm install
-npm start
+## Deployed : 
+- Frontend using vercel
+- Backend and Database using Render
