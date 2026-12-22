@@ -9,7 +9,7 @@ My task 1 for ACM web recruitment- 2026
 
 
 ## Project Structure
-
+``` text
 acm-task1/
 ├── index.html          # Entry HTML file
 ├── package.json        # Dependencies and scripts
