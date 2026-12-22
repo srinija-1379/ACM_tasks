@@ -2,7 +2,13 @@
 
 FINAL LINK : https://acm-tasks.vercel.app/
 
-A role-based student portal for managing announcements, study resources (with file uploads), and campus events.
+admin access details : 
+admin@gmail.com
+admin@123
+
+
+
+A role-based student portal for managing announcements, study resources (with file uploads), and campus events, to make life a bit easier.
 
 ## Tech Stack
 - **Frontend:** React 19, Vite, Tailwind CSS v4, React Router
